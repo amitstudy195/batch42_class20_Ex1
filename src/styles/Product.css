@@ -1,0 +1,22 @@
+
+
+.product-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px
+}
+
+.card {
+    border: 1px solid orange;
+    padding: 20px;
+    background-color: beige;
+}
+
+.card img {
+    width: 100%;
+}
